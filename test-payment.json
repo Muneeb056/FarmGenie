@@ -1,0 +1,8 @@
+{
+  "price": 10,
+  "productName": "Test Product",
+  "productDescription": "Test Description",
+  "productId": "test-123",
+  "sellerId": "seller-123",
+  "sellerName": "Test Seller"
+}
